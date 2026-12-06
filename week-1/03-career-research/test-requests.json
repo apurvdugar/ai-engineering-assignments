@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Frontend role, React skills",
+    "body": { "targetRole": "Frontend Developer", "currentSkills": ["HTML", "CSS", "JavaScript", "React"], "experienceLevel": "Fresher", "location": "India" }
+  },
+  {
+    "name": "Backend role, Node.js skills",
+    "body": { "targetRole": "Backend Developer", "currentSkills": ["JavaScript", "Node.js", "Express", "MongoDB"], "experienceLevel": "Fresher", "location": "India" }
+  },
+  {
+    "name": "AI Engineer, no AI skills",
+    "body": { "targetRole": "AI Engineer", "currentSkills": ["Python", "Git"], "experienceLevel": "Fresher", "location": "India" }
+  },
+  {
+    "name": "Different target location",
+    "body": { "targetRole": "Backend Developer", "currentSkills": ["Java", "Spring Boot"], "experienceLevel": "Junior (1-2 years)", "location": "Berlin, Germany" }
+  },
+  {
+    "name": "Empty skills array (complete beginner)",
+    "body": { "targetRole": "Data Analyst", "currentSkills": [], "experienceLevel": "Fresher", "location": "Bengaluru, India" }
+  },
+  {
+    "name": "Bonus: weeksAvailable = 8",
+    "body": { "targetRole": "DevOps Engineer", "currentSkills": ["Linux", "Bash"], "experienceLevel": "Fresher", "location": "India", "weeksAvailable": 8 }
+  },
+  {
+    "name": "Missing target role (expect 400)",
+    "body": { "currentSkills": ["JavaScript"], "experienceLevel": "Fresher", "location": "India" }
+  },
+  {
+    "name": "currentSkills not an array (expect 400)",
+    "body": { "targetRole": "Backend Developer", "currentSkills": "JavaScript, Node.js", "experienceLevel": "Fresher", "location": "India" }
+  }
+]
