@@ -1,0 +1,11 @@
+[
+  { "name": "Price of MacBook Air (internal lookup)", "body": { "prompt": "What is the price of the MacBook Air?" } },
+  { "name": "Laptops <= INR 60,000", "body": { "prompt": "Which laptops do you have under or equal to INR 60,000?" } },
+  { "name": "Dell Inspiron availability", "body": { "prompt": "Is the Dell Inspiron available?" } },
+  { "name": "Available 16GB laptop within INR 60,000", "body": { "prompt": "I am a software engineering student looking for a laptop within 60000 with at least 16GB RAM. What should I buy from your store?" } },
+  { "name": "Compare ASUS Vivobook with online prices (internal + Tavily)", "body": { "prompt": "Compare the ASUS Vivobook price in your store with online prices in India." } },
+  { "name": "Laptop and accessories within INR 60,000", "body": { "prompt": "I need a laptop plus a mouse and keyboard, all within INR 60,000 total. What can I buy?" } },
+  { "name": "General question (no tools)", "body": { "prompt": "What is an operating system?" } },
+  { "name": "Unknown product", "body": { "prompt": "Do you sell the iPhone 15?" } },
+  { "name": "Empty prompt (expect 400)", "body": { "prompt": "" } }
+]
