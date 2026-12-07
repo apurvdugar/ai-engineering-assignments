@@ -1,0 +1,25 @@
+{
+  "name": "ai-university-helpdesk-agent",
+  "version": "1.0.0",
+  "description": "Assignment 04 - AI University Helpdesk Agent (Express + LangChain agent + custom Zod tool)",
+  "main": "src/server.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/*.test.js",
+    "smoke": "node scripts/smoke.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/core": "^1.5.2",
+    "@langchain/google": "^0.2.18",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "langchain": "^1.6.10",
+    "zod": "^4.6.7"
+  },
+  "type": "module"
+}
