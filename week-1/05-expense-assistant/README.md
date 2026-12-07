@@ -51,7 +51,7 @@ npm start                 # http://localhost:3005
 | Variable | Description |
 | --- | --- |
 | `GEMINI_API_KEY` | Gemini API key |
-| `GEMINI_MODEL` | Model identifier, e.g. `gemini-2.5-flash` |
+| `GEMINI_MODEL` | Model identifier, e.g. `gemini-3.5-flash-lite` |
 | `PORT` | Optional, defaults to `3005` |
 
 ## API

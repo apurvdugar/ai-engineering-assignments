@@ -42,7 +42,7 @@ npm start                 # http://localhost:3003
 | Variable | Description |
 | --- | --- |
 | `GEMINI_API_KEY` | Gemini API key |
-| `GEMINI_MODEL` | Model identifier, e.g. `gemini-2.5-flash` |
+| `GEMINI_MODEL` | Model identifier, e.g. `gemini-3.5-flash-lite` |
 | `TAVILY_API_KEY` | Tavily API key (https://tavily.com) |
 | `PORT` | Optional, defaults to `3003` |
 
